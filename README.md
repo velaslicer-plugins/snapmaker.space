@@ -2,8 +2,6 @@
 
 A plugin for [Vela Slicer.NET](https://github.com/blivenwei/VELA-SLICER). Browse, search and download models from Snapmaker Space on the Home page; search and download need a Snapmaker ID sign-in.
 
-The release packages of Vela Slicer.NET already include this plugin. Use this repository for a newer version, or to put the plugin back after removing it.
-
 ## Install
 
 1. Download `snapmaker.space-<version>.zip` from this repository's **Releases** (right-hand side of the page).
@@ -23,8 +21,6 @@ The plugin folder is normally `%APPDATA%\Vela Slicer.NET\plugins`; with a `data_
 # 在线模型 · Snapmaker Space
 
 [Vela Slicer.NET](https://github.com/blivenwei/VELA-SLICER) 的插件。在首页浏览、搜索、下载 Snapmaker Space 的模型；搜索和下载需要登录 Snapmaker ID。
-
-Vela Slicer.NET 的安装包和绿色包已经带了这个插件。想换新版本、或者删掉后装回来时才需要这个仓库。
 
 ## 安装
 
